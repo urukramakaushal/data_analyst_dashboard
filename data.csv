@@ -1,0 +1,9 @@
+Factory,Machine,Temperature,Status
+Tokyo,M-01,68,Running
+Tokyo,M-02,72,Idle
+Berlin,M-03,75,Running
+Berlin,M-04,88,Error
+Osaka,M-05,70,Running
+Osaka,M-06,65,Idle
+Shenzhen,M-07,90,Error
+Shenzhen,M-08,85,Running

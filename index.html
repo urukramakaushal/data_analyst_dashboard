@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Factory Telemetry Analysis</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Factory Telemetry Data Analysis</h1>
+  <p>Data Analyst Project | GitHub Pages</p>
+</header>
+
+<section class="kpi-section">
+  <div class="kpi">
+    <h2 id="totalMachines">0</h2>
+    <p>Total Machines</p>
+  </div>
+  <div class="kpi">
+    <h2 id="avgTemp">0°C</h2>
+    <p>Avg Temperature</p>
+  </div>
+  <div class="kpi">
+    <h2 id="errorRate">0%</h2>
+    <p>Error Rate</p>
+  </div>
+</section>
+
+<section class="charts">
+  <div class="chart-card">
+    <h3>Temperature by Factory</h3>
+    <canvas id="tempChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <h3>Machine Status Distribution</h3>
+    <canvas id="statusChart"></canvas>
+  </div>
+</section>
+
+<section class="table-section">
+  <h3>Telemetry Dataset</h3>
+  <table id="dataTable">
+    <thead>
+      <tr>
+        <th>Factory</th>
+        <th>Machine</th>
+        <th>Temperature</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<footer>
+  <p>© 2025 Data Analyst Project | Built with HTML, CSS & JS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
